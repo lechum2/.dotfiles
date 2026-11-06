@@ -1,4 +1,4 @@
-config_version = 15
+config_version = 16
 
 [backdrop]
 blur_intensity = 0.19999999552965164
@@ -67,12 +67,40 @@ transition = []
 [lockscreen_widgets]
 enabled = false
 schema_version = 2
-widget_order = [ "lockscreen-login-box@DP-2", "lockscreen-login-box@eDP-1" ]
+widget_order = [ "lockscreen-login-box@DP-1", "lockscreen-login-box@DP-2", "lockscreen-login-box@eDP-1" ]
 
     [lockscreen_widgets.grid]
     cell_size = 16
     major_interval = 4
     visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@DP-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 898.0
+    output = "DP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@DP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
 
     [lockscreen_widgets.widget."lockscreen-login-box@DP-2"]
     box_height = 196.0
@@ -86,7 +114,7 @@ widget_order = [ "lockscreen-login-box@DP-2", "lockscreen-login-box@eDP-1" ]
     type = "login_box"
 
         [lockscreen_widgets.widget."lockscreen-login-box@DP-2".settings]
-        background_color = "surface_variant"
+        background_color = "surface_container"
         background_opacity = 0.88
         background_radius = 12.0
         center_password_text = false
@@ -97,6 +125,7 @@ widget_order = [ "lockscreen-login-box@DP-2", "lockscreen-login-box@eDP-1" ]
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+        show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = true
         show_weather = true
@@ -113,7 +142,7 @@ widget_order = [ "lockscreen-login-box@DP-2", "lockscreen-login-box@eDP-1" ]
     type = "login_box"
 
         [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
-        background_color = "surface_variant"
+        background_color = "surface_container"
         background_opacity = 0.88
         background_radius = 12.0
         center_password_text = false
@@ -124,6 +153,7 @@ widget_order = [ "lockscreen-login-box@DP-2", "lockscreen-login-box@eDP-1" ]
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+        show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = true
         show_weather = true
@@ -160,16 +190,16 @@ transition = []
     interval_seconds = 3600
 
     [wallpaper.default]
-    path = "/home/lechu/Pictures/Wallpapers/sshWeHaveAPlanOrange.jpg"
+    path = "/home/lechu/Pictures/Wallpapers/FD1TL3f.jpg"
 
     [wallpaper.last]
-    path = "/home/lechu/Pictures/Wallpapers/sshWeHaveAPlanOrange.jpg"
+    path = "/home/lechu/Pictures/Wallpapers/FD1TL3f.jpg"
 
     [wallpaper.monitors.DP-2]
     path = "/home/lechu/Pictures/Wallpapers/sshWeHaveAPlanOrange.jpg"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/lechu/Pictures/Wallpapers/sshWeHaveAPlanOrange.jpg"
+    path = "/home/lechu/Pictures/Wallpapers/FD1TL3f.jpg"
 
     [[wallpaper.favorite]]
     path = "/home/lechu/Pictures/Wallpapers/2d2554b.png"
