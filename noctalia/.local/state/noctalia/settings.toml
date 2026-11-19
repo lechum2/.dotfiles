@@ -1,4 +1,4 @@
-config_version = 16
+config_version = 20
 
 [backdrop]
 blur_intensity = 0.19999999552965164
@@ -190,16 +190,16 @@ transition = []
     interval_seconds = 3600
 
     [wallpaper.default]
-    path = "/home/lechu/Pictures/Wallpapers/FD1TL3f.jpg"
+    path = "/home/lechu/Pictures/Wallpapers/d7100d7.png"
 
     [wallpaper.last]
-    path = "/home/lechu/Pictures/Wallpapers/FD1TL3f.jpg"
+    path = "/home/lechu/Pictures/Wallpapers/d7100d7.png"
 
     [wallpaper.monitors.DP-2]
     path = "/home/lechu/Pictures/Wallpapers/sshWeHaveAPlanOrange.jpg"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/lechu/Pictures/Wallpapers/FD1TL3f.jpg"
+    path = "/home/lechu/Pictures/Wallpapers/d7100d7.png"
 
     [[wallpaper.favorite]]
     path = "/home/lechu/Pictures/Wallpapers/2d2554b.png"
