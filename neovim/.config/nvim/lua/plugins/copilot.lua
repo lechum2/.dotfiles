@@ -47,7 +47,7 @@ return {
             or "make",
         event = "VeryLazy",
         cmd = { "AvanteChat", "AvanteEdit" },
-        version = false, -- Never set this value to "*"! Never!
+        version = "*",
         ---@module 'avante'
         ---@type avante.Config
         opts = {
@@ -56,10 +56,13 @@ return {
             instructions_file = "avante.md",
             -- for example
             provider = "copilot",
-            mode = "legacy",
             windows = {
-                width = 40,
-            }
+                width = 50,
+            },
+            behavior = {
+                show_token_usage = true,
+                auto_approve_tool_permissions = true,
+            },
         },
     },
 }
