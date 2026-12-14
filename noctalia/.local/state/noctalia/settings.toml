@@ -34,7 +34,7 @@ start = [ "control-center", "launcher", "wallpaper", "workspaces" ]
     enabled = true
 
 [dock]
-background_opacity = 0.99999997764825821
+background_opacity = 0.9999999776482582
 concave_edge_corners = false
 radius = 0
 shadow = false
@@ -220,3 +220,6 @@ format = "{:%d-%m %H:%M}"
 
 [widget.control-center]
 glyph = "bat"
+
+[widget.weather]
+show_condition = false
